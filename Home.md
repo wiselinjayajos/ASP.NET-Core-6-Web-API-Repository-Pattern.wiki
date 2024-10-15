@@ -59,7 +59,7 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 ## License
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-### Support
+## Support
 If you find this project useful, consider supporting me by buying me a coffee! ☕  
 
 [<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200">](https://www.buymeacoffee.com/wiselinjayjayajos)
